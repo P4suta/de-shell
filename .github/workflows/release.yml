@@ -20,7 +20,7 @@ env:
 jobs:
   release-qualification:
     name: Final release qualification
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     timeout-minutes: 45
     steps:
       - name: Check out source
@@ -67,7 +67,7 @@ jobs:
 
   dynamic-analysis:
     name: Fuzz, Miri, ASan, and UBSan
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     timeout-minutes: 120
     steps:
       - name: Check out source
@@ -360,7 +360,7 @@ jobs:
       - dynamic-analysis
       - release-qualification
       - migration-e2e
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     timeout-minutes: 20
     environment: release
     permissions:
