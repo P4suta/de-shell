@@ -160,7 +160,7 @@ repository = "https://github.com/P4suta/de-shell"
 [workspace.dependencies]
 base64 = "0.23.1"
 clap = { version = "4.6.6", features = ["derive"] }
-find-msvc-tools = "=0.1.11"
+find-msvc-tools = "=0.1.16"
 libc = "0.2.189"
 proc-macro2 = { version = "1.0.107", features = ["span-locations"] }
 regex = "1.13.1"
@@ -170,7 +170,7 @@ serde_yaml_bw = "2.5.8"
 sha2 = "0.11.0"
 tempfile = "3.27.0"
 toml = "1.1.4"
-tree-sitter = "=0.26.11"
+tree-sitter = "=0.27.2"
 tree-sitter-bash = "=0.25.1"
 tree-sitter-batch = "=0.11.1"
 tree-sitter-fish = "=3.6.0"
